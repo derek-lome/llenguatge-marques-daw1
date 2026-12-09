@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ca">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coneix la història, els fundadors i els col·laboradors de TGNotícies.">
+  <meta name="author" content="TGNotícies">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Qui som | TGNotícies</title>
+</head>
+
+<body>
+  <a class="saltar" href="#contingut">Ves al contingut principal</a>
+  <header class="capcalera">
+    <nav class="menu" aria-label="Navegació principal">
+      <a href="index.html" class="logo">TG<span>Notícies</span></a>
+      <ul class="menu-links">
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="noticies.html">Notícies</a></li>
+        <li><a href="qui-som.html" aria-current="page">Qui som</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contingut">
+    <section class="qui-portada" aria-labelledby="about-title">
+      <div>
+        <p class="sobre-titol">Mitjà local independent</p>
+        <h1 id="about-title">Qui som</h1>
+        <p>
+          Som un projecte acadèmic que simula una redacció digital dedicada a
+          explicar l'actualitat de Tarragona.
+        </p>
+      </div>
+      <img src="media/img/rambla-nova-tarragona.jpg" alt="Rambla Nova de Tarragona">
+    </section>
+
+    <section class="seccio fundadors" aria-labelledby="founders-title">
+      <img src="media/img/port-tarragona.jpg" alt="Vista de Tarragona i el seu litoral">
+      <div class="fundadors-text">
+        <p class="sobre-titol">La nostra història</p>
+        <h2 id="founders-title">Els fundadors</h2>
+        <p>
+          TGNotícies neix de la voluntat de crear un espai d'informació local
+          clar i pròxim. El projecte vol donar visibilitat a allò que passa
+          als carrers, als barris i a les entitats de Tarragona.
+        </p>
+        <p>
+          La redacció treballa amb tres valors principals: proximitat,
+          claredat i responsabilitat. Tots els continguts són ficticis i s'han
+          creat amb una finalitat acadèmica.
+        </p>
+      </div>
+    </section>
+
+    <section class="collaboradors" aria-labelledby="collaborators-title">
+      <div class="titol-centre">
+        <p class="sobre-titol">Treball en xarxa</p>
+        <h2 id="collaborators-title">Els nostres col·laboradors</h2>
+      </div>
+      <div class="graella-collaboradors">
+        <div>
+          <strong>Entitats locals</strong><span>Propostes dels barris</span>
+        </div>
+        <div>
+          <strong>Equip cultural</strong><span>Agenda i patrimoni</span>
+        </div>
+        <div>
+          <strong>Corresponsals</strong><span>Informació de proximitat</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="envia-noticia" aria-labelledby="envia-qui-title">
+      <div class="envia-text">
+        <p class="sobre-titol">Participa</p>
+        <h2 id="envia-qui-title">Envia una notícia a TGNotícies</h2>
+        <p>
+          La participació ciutadana ens ajuda a conèixer millor la ciutat.
+        </p>
+      </div>
+      <form class="envia-form" action="mailto:redaccio@tgnoticies.cat" method="post" enctype="text/plain">
+        <div class="fila-form">
+          <div class="camp-form">
+            <label for="nom-qui">Nom</label><input id="nom-qui" name="nom" type="text" required>
+          </div>
+          <div class="camp-form">
+            <label for="email-qui">Correu</label><input id="email-qui" name="email" type="email" required>
+          </div>
+        </div>
+        <div class="camp-form">
+          <label for="proposta-qui">Proposta</label><textarea id="proposta-qui" name="proposta" rows="5"
+            required></textarea>
+        </div>
+        <div class="acceptar">
+          <input id="privacitat-qui" type="checkbox" required><label for="privacitat-qui">Accepto la
+            <a href="privacitat.html">política de privacitat</a>.</label>
+        </div>
+        <button class="boto" type="submit">Enviar proposta</button>
+      </form>
+    </section>
+  </main>
+  <footer class="peu">
+    <div class="peu-graella">
+      <div>
+        <p class="peu-logo">TGNotícies</p>
+        <p>Informació local clara, útil i propera.</p>
+      </div>
+      <div>
+        <h2>Seccions</h2>
+        <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="noticies.html">Notícies</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Informació</h2>
+        <ul>
+          <li><a href="privacitat.html">Privacitat</a></li>
+          <li>
+            <a href="mailto:redaccio@tgnoticies.cat">Correu de redacció</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <p class="drets">© 2026 TGNotícies</p>
+  </footer>
+</body>
+
+</html>

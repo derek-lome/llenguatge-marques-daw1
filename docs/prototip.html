@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prototip visual | TGNotícies</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #172326;
+        background: #edf2f2;
+        font-family: Arial, sans-serif;
+      }
+      header {
+        padding: 1.5rem;
+        color: white;
+        background: #0c4c54;
+        text-align: center;
+      }
+      main {
+        width: min(1500px, 96%);
+        margin: 2rem auto;
+      }
+      .note {
+        padding: 1rem;
+        background: #fff7dd;
+        border-left: 5px solid #e2a33a;
+      }
+      .screens {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.2rem;
+        margin-top: 2rem;
+        align-items: start;
+      }
+      .screen {
+        padding: 8px;
+        background: white;
+        border: 2px solid #839497;
+      }
+      .screen h2 {
+        margin: 0.4rem;
+        text-align: center;
+        font-size: 1rem;
+      }
+      .box {
+        margin: 7px 0;
+        padding: 7px;
+        border: 1px solid #839497;
+        text-align: center;
+      }
+      .nav {
+        height: 36px;
+        background: #dce8e9;
+      }
+      .hero {
+        height: 105px;
+        background: #a9c1c3;
+      }
+      .feature {
+        height: 115px;
+        background: #dce8e9;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+      }
+      .grid span {
+        height: 60px;
+        background: #dce8e9;
+        border: 1px solid #9cadb0;
+      }
+      .form {
+        height: 145px;
+        background: #eef5f5;
+      }
+      .footer {
+        height: 90px;
+        color: white;
+        background: #172326;
+      }
+      .about {
+        height: 155px;
+        background: #dce8e9;
+      }
+      .collabs {
+        height: 80px;
+        background: #eef5f5;
+      }
+      @media (max-width: 1000px) {
+        .screens {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 550px) {
+        .screens {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Prototip visual de TGNotícies</h1>
+      <p>Estructura de contingut basada en el borrador del projecte</p>
+    </header>
+    <main>
+      <p class="note">
+        Els blocs representen la distribució i l'ordre del contingut. Els
+        colors, textos i imatges definitius s'apliquen a les pàgines
+        implementades.
+      </p>
+      <div class="screens">
+        <section class="screen">
+          <h2>Inici</h2>
+          <div class="box nav">Capçalera</div>
+          <div class="box hero">Hero: imatge + titular + botó</div>
+          <div class="box">
+            <strong>Actualitat</strong>
+            <div class="feature">Notícia principal</div>
+            <div class="grid">
+              <span></span><span></span><span></span><span></span><span></span
+              ><span></span>
+            </div>
+            <div class="feature">Notícies de format ample</div>
+            <div class="grid"><span></span><span></span><span></span></div>
+            <small>Veure més notícies</small>
+          </div>
+          <div class="box form">Promoció + formulari</div>
+          <div class="box footer">Peu de pàgina</div>
+        </section>
+        <section class="screen">
+          <h2>Notícies</h2>
+          <div class="box nav">Capçalera</div>
+          <div class="box hero">Notícia del dia</div>
+          <div class="box">
+            <strong>Categories</strong>
+            <div class="grid">
+              <span></span><span></span><span></span><span></span><span></span
+              ><span></span>
+            </div>
+          </div>
+          <div class="box">
+            <strong>Actualitat destacada</strong>
+            <div class="grid">
+              <span></span><span></span><span></span><span></span><span></span
+              ><span></span>
+            </div>
+          </div>
+          <div class="box form">Promoció + formulari</div>
+          <div class="box footer">Peu de pàgina</div>
+        </section>
+        <section class="screen">
+          <h2>Qui som</h2>
+          <div class="box nav">Capçalera</div>
+          <div class="box hero">Text + imatge</div>
+          <div class="box about">Imatge dels fundadors + text</div>
+          <div class="box collabs">Col·laboradors</div>
+          <div class="box form">Promoció + formulari</div>
+          <div class="box footer">Peu de pàgina</div>
+        </section>
+        <section class="screen">
+          <h2>Contacte</h2>
+          <div class="box nav">Capçalera</div>
+          <div class="box">
+            <strong>Contacte'ns</strong>
+            <div class="form">Formulari general de contacte</div>
+          </div>
+          <div class="box footer">Peu de pàgina</div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
+

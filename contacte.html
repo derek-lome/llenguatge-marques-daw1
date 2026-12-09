@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ca">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta amb la redacció de TGNotícies.">
+  <meta name="author" content="TGNotícies">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Contacte | TGNotícies</title>
+</head>
+
+<body>
+  <a class="saltar" href="#contingut">Ves al contingut principal</a>
+  <header class="capcalera">
+    <nav class="menu" aria-label="Navegació principal">
+      <a href="index.html" class="logo">TG<span>Notícies</span></a>
+      <ul class="menu-links">
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="noticies.html">Notícies</a></li>
+        <li><a href="qui-som.html">Qui som</a></li>
+        <li><a href="contacte.html" aria-current="page">Contacte</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contingut" class="pagina-contacte">
+    <section class="contacte" aria-labelledby="contact-title">
+      <div class="titol-centre">
+        <p class="sobre-titol">Parlem?</p>
+        <h1 id="contact-title">Contacte'ns</h1>
+        <p>Envia'ns una consulta, correcció o proposta.</p>
+      </div>
+      <form action="mailto:redaccio@tgnoticies.cat" method="post" enctype="text/plain">
+        <div class="camp-form">
+          <label for="nom">Nom i cognoms</label><input id="nom" name="nom" type="text" autocomplete="name" required>
+        </div>
+        <div class="camp-form">
+          <label for="email">Correu electrònic</label><input id="email" name="email" type="email" autocomplete="email"
+            required>
+        </div>
+        <div class="camp-form">
+          <label for="motiu">Motiu del contacte</label><select id="motiu" name="motiu" required>
+            <option value="">Selecciona una opció</option>
+            <option>Proposta de notícia</option>
+            <option>Correcció</option>
+            <option>Consulta general</option>
+          </select>
+        </div>
+        <div class="camp-form">
+          <label for="missatge">Missatge</label><textarea id="missatge" name="missatge" rows="8" minlength="10"
+            required></textarea>
+        </div>
+        <div class="acceptar">
+          <input id="privacitat" name="consentiment" type="checkbox" required><label for="privacitat">He llegit la
+            <a href="privacitat.html">política de privacitat</a> i accepto el
+            tractament de les dades.</label>
+        </div>
+        <button class="boto" type="submit">Enviar el missatge</button>
+      </form>
+      <p class="dades-contacte">
+        <strong>TGNotícies</strong> · redaccio@tgnoticies.cat · 977 000 000<br>
+        <small>Dades fictícies per a un projecte acadèmic.</small>
+      </p>
+    </section>
+  </main>
+  <footer class="peu">
+    <div class="peu-graella">
+      <div>
+        <p class="peu-logo">TGNotícies</p>
+        <p>Informació local clara, útil i propera.</p>
+      </div>
+      <div>
+        <h2>Seccions</h2>
+        <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="noticies.html">Notícies</a></li>
+          <li><a href="qui-som.html">Qui som</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Informació</h2>
+        <ul>
+          <li><a href="privacitat.html">Privacitat</a></li>
+          <li>
+            <a href="mailto:redaccio@tgnoticies.cat">Correu de redacció</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <p class="drets">© 2026 TGNotícies</p>
+  </footer>
+</body>
+
+</html>
