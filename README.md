@@ -40,5 +40,3 @@ No s'utilitzen galetes, analítica ni JavaScript. Per això no cal un bàner de 
 - `rambla-nova-tarragona.jpg`: Carme Ribes Moreno, CC BY-SA 3.0, Wikimedia Commons.
 - `port-tarragona.jpg`: Wikimedia Commons.
 - `industria-tarragona.jpg`: recurs que ja formava part del projecte inicial.
-
-Aquest és un projecte fictici. Les notícies i les dades de contacte no són reals.
